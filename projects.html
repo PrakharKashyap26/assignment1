@@ -5,48 +5,56 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Academic projects and hackathon work by Prakhar Kashyap.">
   <title>Projects | Prakhar Kashyap</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script>window.jQuery || document.documentElement.classList.add("jquery-unavailable");</script>
   <script src="assets/script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html" aria-label="Prakhar Kashyap home">PK<span>.</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button><nav id="primary-nav" class="primary-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="academics.html">Academics</a><a href="projects.html">Projects</a><a href="leadership.html">Leadership</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav></div></header>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html" aria-label="Prakhar Kashyap home">PK<span>.</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button><nav id="primary-nav" class="primary-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-data</a><a href="academics.html">Academics</a><a href="projects.html">Projects</a><a href="leadership.html">Leadership</a><a href="contact.html">Contact</a></nav></div></header>
   <main id="main-content">
     <section class="page-hero"><p class="eyebrow">Academic and CS work</p><h1>Projects</h1><p>Selected college projects and hackathon builds. Placeholder links are clearly marked until the actual repository and demo URLs are added.</p></section>
 
     <section class="section">
+      <div class="project-filters" aria-label="Project filters"><button type="button" class="active" data-project-filter="all">All</button><button type="button" data-project-filter="web">Web</button><button type="button" data-project-filter="database">Database</button><button type="button" data-project-filter="hackathon">Hackathon</button><button type="button" data-project-filter="algorithms">Algorithms</button></div>
       <div class="project-grid">
-        <article class="project-card">
+        <article class="project-card" data-project-category="web">
           <div class="project-meta"><span>Academic · Web</span><span>Team project</span></div>
           <h2>Campus Resource Portal</h2>
           <p>A responsive portal concept for sharing course resources, lab references, and student announcements within a college community.</p>
           <div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Local Storage</span></div>
           <p><strong>Role:</strong> Front-end structure, responsive layouts, navigation, and user-flow design.</p>
           <div class="link-row"><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Repository (placeholder) ↗</a><a href="https://example.com/" target="_blank" rel="noopener noreferrer">Demo (placeholder) ↗</a></div>
+          <button class="project-expand" type="button" data-project-expand aria-expanded="false">Show details</button><div class="project-details"><p>Built around a simple content model for resources, announcements, and student navigation. Validation and accessibility remain future improvements.</p></div>
         </article>
-        <article class="project-card">
+        <article class="project-card" data-project-category="database">
           <div class="project-meta"><span>Academic · Database</span><span>Team project</span></div>
           <h2>Student Activity Manager</h2>
           <p>A database-backed application for recording student activities, categories, dates, and participation status for academic review.</p>
           <div class="tag-row"><span>SQL</span><span>MySQL</span><span>Java/Python</span><span>ER Modeling</span></div>
           <p><strong>Role:</strong> Schema design, relational modeling, CRUD queries, and report extraction.</p>
           <div class="link-row"><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Repository (placeholder) ↗</a><a href="https://example.com/" target="_blank" rel="noopener noreferrer">Demo (placeholder) ↗</a></div>
+          <button class="project-expand" type="button" data-project-expand aria-expanded="false">Show details</button><div class="project-details"><p>Used normalized entities, primary/foreign keys, and query/report scenarios. Add real sample data and a deployed database before publishing.</p></div>
         </article>
-        <article class="project-card">
+        <article class="project-card" data-project-category="hackathon">
           <div class="project-meta"><span>Hackathon · Software</span><span>Team build</span></div>
           <h2>Study Sprint Planner</h2>
           <p>A time-boxed study planning tool that converts a syllabus checklist into focused sessions, review reminders, and daily progress.</p>
           <div class="tag-row"><span>JavaScript</span><span>React</span><span>Local Storage</span><span>Figma</span></div>
           <p><strong>Role:</strong> Feature planning, UI implementation, state handling, and pitch preparation.</p>
           <div class="link-row"><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Repository (placeholder) ↗</a><a href="https://example.com/" target="_blank" rel="noopener noreferrer">Demo (placeholder) ↗</a></div>
+          <button class="project-expand" type="button" data-project-expand aria-expanded="false">Show details</button><div class="project-details"><p>Prototype focused on time-boxed sessions and progress visibility. The current entry is a portfolio description; replace with verified hackathon details and links.</p></div>
         </article>
-        <article class="project-card">
+        <article class="project-card" data-project-category="algorithms">
           <div class="project-meta"><span>Academic · Algorithms</span><span>Individual</span></div>
           <h2>Data Structure Visualizer</h2>
           <p>An educational visualizer for arrays, stacks, queues, linked lists, and binary search trees with step-by-step operation output.</p>
           <div class="tag-row"><span>C/C++</span><span>Java</span><span>Algorithms</span><span>CLI/UI</span></div>
           <p><strong>Role:</strong> Data structure implementation, edge-case handling, and visual operation flow.</p>
           <div class="link-row"><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Repository (placeholder) ↗</a><a href="https://example.com/" target="_blank" rel="noopener noreferrer">Demo (placeholder) ↗</a></div>
+          <button class="project-expand" type="button" data-project-expand aria-expanded="false">Show details</button><div class="project-details"><p>Designed to show operation order and edge cases. Replace the placeholder links with a verified repository/demo when available.</p></div>
         </article>
       </div>
     </section>

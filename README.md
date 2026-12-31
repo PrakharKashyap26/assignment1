@@ -1,10 +1,12 @@
-# Prakhar Kashyap — BIT College Portfolio
+# Prakhar Kashyap — Resume + Bio-data Portfolio
 
 A standalone, responsive multi-page college portfolio for Prakhar Kashyap, a 3rd-year / 5th-semester B.E./B.Tech CSE student at Bangalore Institute of Technology (BIT), Bengaluru.
 
 ## Pages
 
-- `index.html` — home, academic snapshot, profile-photo placeholder, and quick navigation
+- `index.html` — home, academic snapshot, profile photo, and quick navigation
+- `resume.html` — ATS-clean print-ready resume, print button, PDF embed/download
+- `biodata.html` — structured academic/personal Bio-data table
 - `academics.html` — coursework, semester progression, CGPA standing, and lab/exam focus
 - `projects.html` — academic CS projects and hackathon work
 - `leadership.html` — former VP role at OSCode-BIT and campus technical activities
@@ -14,7 +16,8 @@ A standalone, responsive multi-page college portfolio for Prakhar Kashyap, a 3rd
 Shared files:
 
 - `assets/style.css` — responsive layout, navigation, cards, and print styling
-- `assets/script.js` — mobile navigation, active-page state, and copy helper
+- `assets/script.js` — jQuery-enhanced/native-fallback mobile navigation, active state, copy helper, project filters/expansion, and page transitions
+- jQuery 3.7.1 loads from CDN with a clean unavailable fallback check
 
 ## Local preview
 
@@ -25,6 +28,14 @@ python -m http.server 8000
 ```
 
 Then open `http://localhost:8000/index.html`.
+
+## Cloud hosting
+
+The intended GitHub Pages URL for the new public repository is:
+
+`https://prakharkashyap26.github.io/resume-biodata-portfolio/`
+
+After creating the repository and enabling Pages from `main` / root, verify the URL and subpages.
 
 ## Assets
 
