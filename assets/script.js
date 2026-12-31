@@ -47,15 +47,6 @@
     button.addEventListener("click", () => window.print());
   });
 
-  const pdfFrame = document.querySelector("[data-pdf-frame]");
-  if (pdfFrame) {
-    fetch("assets/Prakhar_Kashyap_Resume.pdf", { method: "HEAD" })
-      .then((response) => {
-        if (response.ok) pdfFrame.src = "assets/Prakhar_Kashyap_Resume.pdf";
-      })
-      .catch(() => {});
-  }
-
   document.querySelectorAll("[data-project-filter]").forEach((button) => {
     button.addEventListener("click", () => {
       const category = button.dataset.projectFilter;
