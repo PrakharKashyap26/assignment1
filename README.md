@@ -26,11 +26,14 @@ python -m http.server 8000
 
 Then open `http://localhost:8000/index.html`.
 
-## Asset drop-ins
+## Assets
 
-Add these files before publishing:
+Included profile photo:
 
-- `assets/prakhar.jpg` — profile photo
+- `assets/casual1.png` — profile photo
+
+Add this file before publishing:
+
 - `assets/Prakhar_Kashyap_Resume.pdf` — final resume PDF
 
-The project intentionally keeps these assets unignored so they can be committed when added.
+The project intentionally keeps these assets unignored so they can be committed.

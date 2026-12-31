@@ -42,10 +42,7 @@ main { min-height: 70vh; }
 .button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
 .button.primary:hover { background: var(--accent-dark); color: #fff; }
 
-.profile-photo { min-height: 320px; display: grid; place-content: center; text-align: center; border: 1px dashed #aab7c8; border-radius: 28px; background: linear-gradient(145deg, var(--accent-soft), #dce5f7), url("prakhar.jpg") center/cover no-repeat; box-shadow: var(--shadow); overflow: hidden; }
-.profile-photo span { font-size: 4.5rem; font-weight: 850; letter-spacing: -.08em; color: var(--accent-dark); opacity: .55; }
-.profile-photo small { display: block; margin-top: 8px; color: var(--muted); }
-.profile-photo[style*="background"] { background-size: cover; }
+.profile-photo { min-height: 320px; border: 1px solid #aab7c8; border-radius: 28px; background: linear-gradient(145deg, rgba(233,238,255,.12), rgba(220,229,247,.18)), url("casual1.png") center 24%/cover no-repeat; box-shadow: var(--shadow); overflow: hidden; }
 
 .section { padding-top: 74px; padding-bottom: 74px; }
 .section-heading { margin-bottom: 28px; }
