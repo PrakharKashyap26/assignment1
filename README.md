@@ -43,7 +43,7 @@ Included profile photo:
 
 - `assets/casual1.png` — profile photo
 
-Add this file before publishing:
+Included resume PDF:
 
 - `assets/Prakhar_Kashyap_Resume.pdf` — final resume PDF
 
